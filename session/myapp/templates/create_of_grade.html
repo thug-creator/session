@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Добавление</title>
+</head>
+
+<body>
+    <h2>Добавление студентов</h2>
+    <form method="POST">
+        {% csrf_token %}
+        <p>
+            <label>Введите первуй оценку</label><br>
+            <input type="number" name="grade1" />
+        </p>
+        <p>
+            <label>Введите вторую оценку</label><br>
+            <input type="number" name="grade2" />
+        </p>
+        <p>
+            <label>Введите третью оценку</label><br>
+            <input type="number" name="grade3" />
+        </p>
+        <p>
+            <label>Введите четвертую оценку</label><br>
+            <input type="number" name="grade4" />
+        </p>
+        <p>
+            <label>Введите средний бал</label><br>
+            <input type="number" name="result" />
+        </p>
+        <input type="submit" value="Сохранить">
+    </form>
+</body>
+
+</html>
